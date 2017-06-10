@@ -1,1 +1,0 @@
-`/api/search` - Query search with keyword. Param can be sent as query string `q`
